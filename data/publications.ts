@@ -38,7 +38,7 @@ export const publications: Publication[] = [
     "citationMetrics": {
       "citationCount": 18,
       "influentialCitationCount": 1,
-      "lastUpdated": "2026-11-22",
+      "lastUpdated": "2026-11-29",
       "source": "semantic-scholar"
     },
     "publicationMetrics": {
